@@ -78,8 +78,8 @@ DBSCAN no logró segmentar bien los datos: con un `eps` alto agrupa todo en un s
 ## Cómo ejecutarlo
 
 ```bash
-git clone https://github.com/Sirelois/Proyecto1---Machine-Learning.git
-cd Proyecto1---Machine-Learning
+git clone https://github.com/Sirelois/financeguard-churn-prediction.git
+cd financeguard-churn-prediction
 pip install -r requirements.txt
 ```
 
